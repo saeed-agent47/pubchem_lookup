@@ -1,7 +1,7 @@
 # PubChem Lookup
-
-(one or two sentences: what it does)
-
+Looks up compound IDs on PubChem, 
+retries when the server is busy (503), 
+and saves the results in a SQLite database.
 ## How to run
 
 ```bash

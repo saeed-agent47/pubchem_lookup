@@ -11,7 +11,7 @@ def get_cid(name):
                 data = response.json()
                 return data["IdentifierList"]["CID"][0]
             elif response.status_code == 503:
-                print('Server is buys, waiting please for 2 seconds ....')
+                print('Server is busy, waiting please for 2 seconds ....')
                 time.sleep(2)
             else:
                 print(response.status_code)
