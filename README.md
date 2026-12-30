@@ -12,8 +12,9 @@ python fetch_pubchem.py
 ## Example output
 
 ```
-aspirin 2244
-acetone 180
-abcxyz123 None
-ethanol 702
+404
+**** saved in database ****
+(180, 'acetone')
+(702, 'ethanol')
+(2244, 'aspirin')
 ```
