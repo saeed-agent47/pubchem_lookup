@@ -4,6 +4,7 @@ import time
 
 
 def get_cid(name):
+    try:
         for attempt in range(3):
             response = requests.get("https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/" + name + "/cids/JSON", timeout=10)
 
@@ -16,6 +17,9 @@ def get_cid(name):
             else:
                 print(response.status_code)
                 return None
+    except requests.exceptions.RequestException:
+        print("network error")
+        return None
 
 
 
