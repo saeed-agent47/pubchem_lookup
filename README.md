@@ -18,3 +18,14 @@ python fetch_pubchem.py
 (702, 'ethanol')
 (2244, 'aspirin')
 ```
+## API
+
+```bash
+pip install -r requirements.txt
+python -m uvicorn main:app --reload
+```
+
+Open `http://127.0.0.1:8000/docs`
+
+- `GET /cid/aspirin` returns `{"name": "aspirin", "cid": 2244}`
+- `GET /cid/abcxyz123` returns `404`

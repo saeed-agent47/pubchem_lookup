@@ -23,7 +23,6 @@ def get_cid(name):
 
 
 
-
 list_name = ["aspirin", "acetone", "abcxyz123", "ethanol"]
 conn = sqlite3.connect("chem.db")
 conn.execute('CREATE TABLE IF NOT EXISTS Compounds (cid INTEGER PRIMARY KEY,name TEXT)')
